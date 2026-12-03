@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1074,
+  "structure": "umbrella",
+  "slug": "westernsydneykitchenrenovation-108",
+  "project": "kitchen-renovation-western-sydney-seasonal-timing-6ca6888f8b30e",
+  "parent_t1_ref": "westernsydneykitchenrenovation-154",
+  "node_role": "feeder",
+  "money_target": "westernsydneykitchenrenovation.com.au",
+  "primary_kw": "kitchen renovation western sydney seasonal timing",
+  "intended_url": "https://sitesau.github.io/westernsydneykitchenrenovation-108/",
+  "tier": "T2",
+  "writeback_nonce": "07cf2e16b43dda34",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/kitchen-renovation-western-sydney-warranty-963099dc2c30a1aba130/",
+      "anchor": "https://sites-e470-2.web.app/kitchen-renovation-western-sydney-warranty-963099dc2c30a1aba130/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
